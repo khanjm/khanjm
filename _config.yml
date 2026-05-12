@@ -24,13 +24,13 @@ repository               : "academicpages/academicpages.github.io"
 author:
   # Biographic information
   avatar           : "profile.png"
-  name             : "Your Sidebar Name"
-  pronouns         : # example: "she/her"  
-  bio              : "Short biography for the left-hand sidebar"
-  location         : "Earth"
-  employer         : "Red Brick University"
-  uri              : # URL
-  email            : "none@example.org" 
+  name             : "Muhammad Jehangir KHAN"
+  pronouns         : # example: "He/his"  
+  bio              : "Research Engineer"
+  location         : "France"
+  employer         : "Université Grenoble-INP"
+  uri              : # https://phelma.grenoble-inp.fr/
+  email            : "muhammad-jehangir.khan@grenoble-inp.fr" 
 
   # Academic websites
   academia         : # URL
